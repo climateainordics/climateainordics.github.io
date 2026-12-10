@@ -5,7 +5,7 @@ image_width: 60%
 layout: single
 people:
 - Kristoffer Aalstad
-summary: Kristoffer Aalstad is a researcher and data scientist in the Department of Geosciences at the University of Oslo. He uses Bayesian data assimilation and probabilistic machine learning to study the cryosphere in cold regions, with a focus on uncertainty.
+summary: Kristoffer Aalstad is a researcher and data scientist in the Department of Geosciences at the University of Oslo.
 title: 'Featured member, December 2026: Kristoffer Aalstad'
 ---
 
