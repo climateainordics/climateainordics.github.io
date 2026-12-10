@@ -277,6 +277,19 @@
     margin-bottom: 1.25em;
     padding-bottom: 0.6em;
     border-bottom: 2px solid $brand-light;
+
+    /* The section title links to the same list page as the "All ..." link */
+    h2 a {
+      color: inherit;
+      text-decoration: none;
+
+      &:hover,
+      &:focus-visible {
+        color: $brand-color;
+        text-decoration: underline;
+        text-underline-offset: 0.15em;
+      }
+    }
   }
 }
 
