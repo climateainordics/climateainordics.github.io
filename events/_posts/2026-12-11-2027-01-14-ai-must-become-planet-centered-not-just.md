@@ -1,0 +1,53 @@
+---
+title: "AI must become planet-centered, not just human-centered"
+summary: "Webinar with Maria Perez-Ortiz, University College London. 
+
+In this talk, I argue why contemporary responsible AI paradigms are not enough to support complex global social and environmental challenges, e.g. climate change. I propose Planet-centered AI as a design philosophy and research agenda that reorients AI toward some of the most complex problems of our time.
+
+The talk will examine why the interconnected systems around us require us to think beyond narrow measures of technological performance or individual harm. I will discuss what this means for how we assess the impacts of AI, and present our international policy work aiming to answer the question &quot;Can we trust language models on climate?&quot;."
+abstract: "In this talk, I argue why contemporary responsible AI paradigms are not enough to support complex global social and environmental challenges, e.g. climate change. I propose Planet-centered AI as a design philosophy and research agenda that reorients AI toward some of the most complex problems of our time.
+
+The talk will examine why the interconnected systems around us require us to think beyond narrow measures of technological performance or individual harm. I will discuss what this means for how we assess the impacts of AI, and present our international policy work aiming to answer the question &quot;Can we trust language models on climate?&quot;."
+people:
+- Olof Mogren
+permalink: /events/2026-12-11-2027-01-14-ai-must-become-planet-centered-not-just
+event_date: 2027-01-14
+event_time: "15:00"
+event_location: ""
+image: /images/posts/2026-12-11-2027-01-14-ai-must-become-planet-centered-not-just.jpg
+youtube: ""
+--- 
+Welcome to this week's Learning Machines seminar.
+
+This seminar is a collaboration between RISE and Climate AI Nordics -- [climateainordics.com](https://climateainordics.com/).
+
+**Title:** AI must become planet-centered, not just human-centered
+
+**Speaker:** Maria Perez-Ortiz, University College London
+
+**Abstract:** In this talk, I argue why contemporary responsible AI paradigms are not enough to support complex global social and environmental challenges, e.g. climate change. I propose Planet-centered AI as a design philosophy and research agenda that reorients AI toward some of the most complex problems of our time.
+
+The talk will examine why the interconnected systems around us require us to think beyond narrow measures of technological performance or individual harm. I will discuss what this means for how we assess the impacts of AI, and present our international policy work aiming to answer the question &quot;Can we trust language models on climate?&quot;.
+
+**About the speaker:** Dr Perez-Ortiz is Associate Professor of Artificial Intelligence and Sustainability University College London, where she co-founded and co-directs the MSc in AI for Sustainable Development. Previously Perez-Ortiz was Lecturer and Senior Research Fellow at UCL and Research Associate at the University of Cambridge. Perez-Ortiz started working on AI technologies for sustainable development before the United Nations set the 2030 SDG Agenda in 2015. Her research examines the profound impact of AI across society and the environment. She is also UNESCO Co-Chair in AI, contributing to international policy on responsible AI.
+
+**Location:** This is an online seminar. Connect using Zoom.
+
+**Date:** 2027-01-14 15:00
+
+
+
+**Upcoming seminars:**
+
+* 2027-01-28: Nicola Messina, ISTI-CNR
+* 2027-02-11: Emanuele Rossi, Sapienza University, Rome
+* 2027-02-25: Yuki Miura, New York University
+* 2027-03-18: Hao Wei, Technical University of Munich (TUM)
+* All seminars are 15:00 CET.
+
+More information and coming seminars: [https://learningmachines.se](https://learningmachines.se)
+
+-- The Learning Machines Team
+
+
+
