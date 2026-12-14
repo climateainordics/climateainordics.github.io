@@ -13,7 +13,7 @@ people:
 - Aleksis Pirinen
 ---
 
-The programme for the [**3rd Nordic Workshop on AI for Climate**](/events/2027-nordic-workshop) keeps growing! The one-day, in-person workshop takes place in **Oslo, Norway, on 22 April 2027**, and we are happy to announce our **third invited speaker: Daniel Holmberg** from the University of Helsinki.
+The programme for the [**3rd Nordic Workshop on AI for Climate**](/events/2027-nordic-workshop) keeps growing! This one-day, in-person workshop takes place in **Oslo, Norway, on 22 April 2027**, and we are happy to announce our **third invited speaker: Daniel Holmberg** from the University of Helsinki.
 
 ## Daniel Holmberg, University of Helsinki
 
@@ -28,7 +28,7 @@ Daniel joins the two invited speakers we [announced in October](/news/2026-10-26
 * **Rubén Valbuena** (Swedish University of Agricultural Sciences) studies how ecosystems change using data from satellites, aircraft and drones, with a focus on forests, airborne laser scanning, carbon sequestration and biodiversity.
 * **Thordis L. Thorarinsdottir** (University of Oslo) is a professor of statistics and data science who develops stochastic models and methods for the environmental sciences, with a focus on uncertainty quantification and probabilistic prediction.
 
-Talk titles and abstracts will follow on the [workshop page](/events/2027-nordic-workshop), and **more invited speakers will be announced soon**.
+Talk titles and abstracts will follow on the [workshop page](/events/2027-nordic-workshop).
 
 ## About the workshop
 
