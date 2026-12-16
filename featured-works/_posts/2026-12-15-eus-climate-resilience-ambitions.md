@@ -9,7 +9,7 @@ socialmedia:
 summary: "As Europe advances both the proposed EU Climate Resilience Law and its broader digital competitiveness agenda, we examine a critical tension at their intersection: the growing reliance of public climate services on privately owned AI models, foundation models, and cloud infrastructure. While AI accelerates climate simulations and makes complex risk insights more accessible, outsourcing core analytical infrastructure to a handful of commercial providers creates risks around transparency, accountability, vendor lock-in, and equitable access for vulnerable communities.
 
 To prevent technological dependencies from undermining public adaptation goals, we introduce an \"extended sovereignty\" framework focused on democratic oversight, auditability, and meaningful control rather than computing capacity alone. It outlines three policy priorities for Europe: recognizing climate services as critical public infrastructure, aligning European AI investments (such as EuroHPC and AI Factories) directly with climate resilience goals, and embedding auditability and open standards into public procurement."
-title: 'Featured work: EU’s climate resilience ambitions require conversations about sovereign AI'
+title: 'EU’s climate resilience ambitions require conversations about sovereign AI'
 ---
 
 Authors: Francesca Larosa, Sandro Calmanti, Matteo De Felice, Marcello Petitta 
