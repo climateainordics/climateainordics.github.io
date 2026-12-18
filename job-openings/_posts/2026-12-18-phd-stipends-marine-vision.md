@@ -5,7 +5,7 @@ people:
 permalink:
 image: /images/external-organizations-logos/aalborg-university-logo.png
 youtube: ""
-deadline: 
+deadline: 2026-12-18
 ---
 
 The Visual Analysis and Perception Lab at Aalborg University invites applications for one or more full-time, three-year PhD stipends in Marine Vision and Artificial Intelligence. The positions are housed in the Department of Architecture, Design and Media Technology (Technical Faculty of IT and Design) under the Electrical and Electronic Engineering PhD programme, and include affiliation with the Pioneer Center for Artificial Intelligence.
