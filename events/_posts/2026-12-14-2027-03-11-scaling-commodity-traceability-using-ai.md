@@ -1,6 +1,6 @@
 ---
 title: "Scaling commodity traceability using satellite imagery, foundation models, and LLMs"
-summary: "Webinar with Shirish Bhattarai, Stockholm Environment Institute and Trase. 
+summary: "Webinar with Jailson Soares, Stockholm Environment Institute and Trase. 
 
 Commodities like soy lose their traceability in the middle of the supply chain which include silos, warehouses and processing facilities where harvests from many farms are mixed. Trase has developed a solution that uses two state-of-the-art geospatial foundation models, AlphaEarth and Clay, to automatically identify agricultural facilities at scale from high-resolution satellite imagery. It also integrates a large language model, Gemini 2.5 Pro, with the Google Places API to connect physical assets with corporate entities, drawing on corporate registries, tax databases and digital maps. In Brazil, this helped in mapping hundreds of soy facilities missing from official registries and brought the known total to over 9,300. At the event, Jailson Soares, Data Scientist at Stockholm Environment Institute, will share about this project, the approach taken and what it has achieved so far. He will also cover the open challenges, and how the approach could scale to other commodities and regions"
 abstract: "Commodities like soy lose their traceability in the middle of the supply chain which include silos, warehouses and processing facilities where harvests from many farms are mixed. Trase has developed a solution that uses two state-of-the-art geospatial foundation models, AlphaEarth and Clay, to automatically identify agricultural facilities at scale from high-resolution satellite imagery. It also integrates a large language model, Gemini 2.5 Pro, with the Google Places API to connect physical assets with corporate entities, drawing on corporate registries, tax databases and digital maps. In Brazil, this helped in mapping hundreds of soy facilities missing from official registries and brought the known total to over 9,300. At the event, Jailson Soares, Data Scientist at Stockholm Environment Institute, will share about this project, the approach taken and what it has achieved so far. He will also cover the open challenges, and how the approach could scale to other commodities and regions"
@@ -10,7 +10,7 @@ permalink: /events/2026-12-14-2027-03-11-scaling-commodity-traceability-using-ai
 event_date: 2027-03-11
 event_time: "15:00"
 event_location: ""
-image: /images/posts/2026-12-14-2027-03-11-scaling-commodity-traceability-using-ai.jpg
+
 youtube: ""
 --- 
 Welcome to this week's Learning Machines seminar.
@@ -19,7 +19,7 @@ This seminar is a collaboration between RISE and Climate AI Nordics -- [climatea
 
 **Title:** Scaling commodity traceability using satellite imagery, foundation models, and LLMs
 
-**Speaker:** Shirish Bhattarai, Stockholm Environment Institute and Trase
+**Speaker:** Jailson Soares, Stockholm Environment Institute and Trase
 
 **Abstract:** Commodities like soy lose their traceability in the middle of the supply chain which include silos, warehouses and processing facilities where harvests from many farms are mixed. Trase has developed a solution that uses two state-of-the-art geospatial foundation models, AlphaEarth and Clay, to automatically identify agricultural facilities at scale from high-resolution satellite imagery. It also integrates a large language model, Gemini 2.5 Pro, with the Google Places API to connect physical assets with corporate entities, drawing on corporate registries, tax databases and digital maps. In Brazil, this helped in mapping hundreds of soy facilities missing from official registries and brought the known total to over 9,300. At the event, Jailson Soares, Data Scientist at Stockholm Environment Institute, will share about this project, the approach taken and what it has achieved so far. He will also cover the open challenges, and how the approach could scale to other commodities and regions
 
