@@ -15,7 +15,7 @@ event_date: 2026-12-03
 event_time: "15:00"
 event_location: "Lindholmsallén 10, Gothenburg"
 image: /images/posts/2026-11-02-2026-12-03-reinforcement-learning-for-climate-resilient-urban-transport.jpg
-youtube: ""
+youtube: "t37DtBKnzZ8"
 --- 
 Welcome to this week's Learning Machines seminar.
 
