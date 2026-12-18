@@ -10,7 +10,7 @@ permalink: /events/2026-12-14-2027-03-11-scaling-commodity-traceability-using-ai
 event_date: 2027-03-11
 event_time: "15:00"
 event_location: ""
-
+image: /images/posts/2026-12-14-2027-03-11-scaling-commodity-traceability-using-ai.jpg
 youtube: ""
 --- 
 Welcome to this week's Learning Machines seminar.
